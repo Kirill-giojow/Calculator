@@ -24,7 +24,7 @@ def average(numbers):
 
 # Ввод двух чисел
 def input_numbers():
-    a = float(input("Введите первое число: "))
+    a = float(input("Введите первое число для вычисления: "))
     b = float(input("Введите второе число: "))
     return a, b
 
