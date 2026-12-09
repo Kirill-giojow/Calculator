@@ -55,5 +55,8 @@ python -m unittest -v
 
 ## Документация
 
-[Примеры Markdown](docs/MARKDOWN_EXAMPLES.md)  
-
+- [Примеры Markdown](docs/MARKDOWN_EXAMPLES.md)
+- [Инструкция по установке](docs/INSTALL.md)
+- [Руководство пользователя](docs/USER_GUIDE.md)
+- [Тестирование программы](docs/TESTING.md)
+- [История изменений](CHANGELOG.md)
