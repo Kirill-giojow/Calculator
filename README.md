@@ -60,3 +60,4 @@ python -m unittest -v
 - [Руководство пользователя](docs/USER_GUIDE.md)
 - [Тестирование программы](docs/TESTING.md)
 - [История изменений](CHANGELOG.md)
+- [Wiki проекта](https://github.com/Kirill-giojow/Calculator/wiki)
