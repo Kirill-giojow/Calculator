@@ -23,8 +23,12 @@
 
 ## Установка
 
-Скачать или клонировать репозиторий проекта.
-Открыть папку Calculator в Visual Studio Code.
+Откройте терминал и выполните команды:
+
+```bash
+git clone https://github.com/Kirill-giojow/Calculator.git
+cd Calculator
+```
 
 ## Запуск программы
 
@@ -33,6 +37,10 @@
 ```bash
 python main.py
 ```
+## Примеры использования
+
+1. Выберите пункт 1 (сложение), введите 5 и 3. Результат: 8.0.
+2. Выберите пункт 4 (деление), введите 10 и 2. Результат: 5.0.
 
 ## Тестирование
 
@@ -62,3 +70,7 @@ python -m unittest -v
 - [История изменений](CHANGELOG.md)
 - [Wiki проекта](https://github.com/Kirill-giojow/Calculator/wiki)
 - [Сайт документации](https://kirill-giojow.github.io/Calculator/)
+
+ ## Автор и сведения о проекте
+
+Автор: Kirill-giojow. Калькулятор создан как учебный проект по дисциплине ИТвПД.
