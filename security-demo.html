@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Безопасный вывод комментариев</title><style>
+  * { box-sizing: border-box; }
+  html { background: #e8f0f8; padding: 24px; }
+  body {
+    max-width: 650px;
+    margin: 24px auto;
+    padding: 30px;
+    font: 16px/1.5 system-ui, sans-serif;
+    color: #172f46;
+    background: white;
+    border-top: 5px solid #245e88;
+    border-radius: 16px;
+    box-shadow: 0 8px 26px #17314b20;
+  }
+  h1 { margin: 0 0 20px; font-size: 30px; }
+  label { display: block; margin-bottom: 6px; font-weight: 600; }
+  input, button { padding: 10px 12px; border-radius: 8px; font: inherit; }
+  input { width: min(100%, 340px); border: 1px solid #8da6ba; margin-bottom: 8px; }
+  button { background: #245e88; color: white; border: 0; cursor: pointer; }
+  button:hover { background: #19486c; }
+  ul { padding: 0; list-style: none; }
+  li {
+    background: #edf5fb;
+    border-left: 3px solid #245e88;
+    padding: 10px 12px;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+  }
+</style>
+<h1>Проверка комментариев</h1>
+<label for="comment">Комментарий:</label>
+<input id="comment" type="text">
+<button id="show" type="button">Показать</button>
+<ul id="result"></ul>
+<script>
+  const comment = document.getElementById('comment');
+  const result = document.getElementById('result');
+  document.getElementById('show').addEventListener('click', () => {
+    const item = document.createElement('li');
+    item.textContent = comment.value;
+    result.appendChild(item);
+  });
+</script>
+</html>
